@@ -1,0 +1,4 @@
+venv
+.env
+h.htlm
+senha_secreta.pem
